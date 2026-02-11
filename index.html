@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jardim Encantado da Elisa</title>
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg,#f3d9ff,#fde7f3);
+  text-align:center;
+  color:#6b2fa3;
+}
+h1 { padding:20px; }
+video, img {
+  width:90%;
+  max-width:420px;
+  border-radius:20px;
+  margin:20px auto;
+  display:block;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+.card {
+  background:white;
+  padding:20px;
+  margin:20px auto;
+  max-width:420px;
+  border-radius:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+input, select, button {
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border-radius:12px;
+  border:1px solid #ddd;
+}
+button {
+  background:#b86adf;
+  color:white;
+  border:none;
+  font-weight:bold;
+  cursor:pointer;
+}
+a {
+  display:inline-block;
+  margin-top:15px;
+  background:#ff7ab6;
+  color:white;
+  padding:12px 20px;
+  border-radius:20px;
+  text-decoration:none;
+}
+</style>
+</head>
+<body>
+
+<h1>🌸 Jardim Encantado da Elisa 🌸</h1>
+
+<video src="video.mp4" autoplay controls></video>
+
+<img src="convite.jpg" alt="Convite">
+
+<div class="card">
+<h2>Confirme sua presença</h2>
+<form>
+<input type="text" placeholder="Seu nome" required>
+<select>
+<option>Vou comparecer</option>
+<option>Não poderei ir</option>
+</select>
+<input type="number" placeholder="Quantidade de acompanhantes" min="0">
+<input type="text" placeholder="Nome dos acompanhantes">
+<button type="submit">Confirmar Presença</button>
+</form>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Rua+Operários+707" target="_blank">
+📍 Ver localização no Google Maps
+</a>
+</div>
+
+</body>
+</html>
